@@ -21,8 +21,6 @@ for r in range(rows):
     for c in range(columns):
         words.append(data[r, c])
 
-print(words)
-
 assert len(words) == num_letters(rows, columns)
 print("Count: ", len(words))
 
